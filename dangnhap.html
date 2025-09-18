@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UFT-8">
+		<title>Đăng Nhập</title>
+		<link href="images/favicon.ico" rel="shortcut icon" type="images/vnd.microsotf.icon"/>
+	</head>
+	<body>
+		<header>
+				<a>
+					<img src="images/logo.png" id="logo"/>
+				</a>	
+			<nav>
+				<a href="trangchu.html">Trang Chủ</a>
+				<a href="gioithieu.html">Giới Thiệu</a>
+				<a href="sanpham.html">Sản Phẩm</a>
+				<a href="tintuc.html">Tin Tức</a>
+				<a href="dangnhap.html">Đăng Nhập</a>
+				<a href="dangky.html">Đăng Ký</a>
+				<a href="lienhe.html">Liên hệ</a>
+			</nav>
+		</header>
+		<main>
+			<fieldset>
+				<legend><h2>Đăng Nhập</h2></legend>
+				<form action="login.php" method="POST" enctype="application/x-www-form-urlencoded">
+					<table>
+						<tr>
+							<th colspan="2">
+								<img src="images/dangnhap/userlogin.png" height="200px"/>
+							</th>
+						<tr>
+							<td><strong style="font-size:20px">Email</strong></td>
+							<td>
+								<label for="email"></label>
+								<input type="text" id="email" name="email" placeholder="Vui lòng nhập email">
+							</td>
+						</tr>
+						<tr>
+							<td><strong style="font-size:20px">Mật Khẩu</strong></td>
+							<td>
+								<label for="matkhau"></label>
+								<input type="password" id="matkhau" name="psw" placeholder="Vui lòng nhập mật khẩu">
+							</td>
+						</tr>
+						<tr>
+							<td></td>
+							<td>&nbsp;
+								<input type="submit" style="font-size:16px" value="Đăng Nhập">
+								<input type="reset" style="font-size:16px" value="Hủy">
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2">
+								<strong style="font-size:20px">Bạn quên <a href="url.html">Mật Khẩu?</a>
+								<input type="checkbox" name="remember"> Ghi nhớ cho lần đăng nhập sau </strong>
+							</td>
+						</tr>
+					</table>
+			</fieldset>
+		</main>
+		<footer>
+			<p>&copy; 2021 Bản quyền thuộc về FreeezeVN.<a href="facebook.com">facebook</a> <a href="twitter.com">twitter</a> <a href="prnterest.com">pinterest</a> <a href="#logo">Về Đầu TRang</a></p>
+		</footer>
+	</body>
+</html>	

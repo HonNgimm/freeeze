@@ -1,0 +1,47 @@
+.bg-menu{
+    background-color: #edede8 ;
+    border: none;
+}
+.color-customize{
+    color: #484646 !important;
+    text-decoration: none;
+}
+
+.nav-hover:hover {
+    text-shadow: 0 0 0.2em  ;
+  }
+
+.search-button
+{
+  background-color: #edede8;
+  border-radius:20%;
+  border: none;
+  color:  #484646; 
+}
+.search-bg{
+  background-color: #edede8;
+  border: 1px solid;
+}
+
+.icon{
+    margin-left: 10px;
+    color: #484646;
+}
+.anhnen {
+    position: relative;
+    text-align: center;
+    color: white;
+  }
+  
+  
+.chu {
+    position: absolute;
+    top: 50%;
+    font-size: 20px; 
+    color: #484646;
+    margin-left: 50px;
+  }
+
+p{
+    text-align: justify;
+}

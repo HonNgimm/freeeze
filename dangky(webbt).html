@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="UFT-8">
+		<title>Đăng Ký</title>
+		<link href="images/favicon.ico" rel="shortcut icon" type="images/vnd.microsotf.icon"/>
+		<link rel="stylesheet" href="mystyle.css">
+	</head>
+	<body>
+		<header>
+				<a>
+					<img class="img0" href="trangchu.html" src="images/logo.png" id="logo"/>
+					<img class="img1" href="trangchu.html" src="header-img1.png"/>
+					<img class="img2" href="trangchu.html" src="header-img2.png"/>
+					<img class="img3" href="trangchu.html" src="header-img3.png"/>
+				</a>	
+			<nav>
+				<a class="button1" href="trangchu.html">Trang Chủ</a>
+				<a class="button1" href="gioithieu.html">Giới Thiệu</a>
+				<a class="button1" href="sanpham.html">Sản Phẩm</a>
+				<a class="button1" href="tintuc.html">Tin Tức</a>
+				<a class="button1" href="dangnhap.html">Đăng Nhập</a>
+				<a class="button1" href="dangky.html">Đăng Ký</a>
+				<a class="button1" href="lienhe.html">Liên hệ</a>
+			</nav>
+		</header>
+		<main>
+			<fieldset>
+				<legend><h2>Đăng Ký</h2></legend>
+				<form action="register.php" method="POST" enctype="multipart/form-data" >
+					<table>
+						<tr>
+							<td><strong style="font-size:20px">Email</strong></td>
+							<td>
+								<label for="email"></label>
+								<input type="text" id="email" name="email" placeholder="Vui lòng nhập email">
+							</td>
+						</tr>
+						<tr>
+							<td><strong style="font-size:20px">Mật Khẩu</strong></td>
+							<td>
+								<label for="matkhau"></label>
+								<input type="password" id="matkhau" name="psw" placeholder="Vui lòng nhập mật khẩu">
+							</td>
+						</tr>
+						<tr>
+							<td><strong style="font-size:20px">Nhập Lại Mật Khẩu &emsp;</strong></td>
+							<td>
+								<label for="matkhau2"></label>
+								<input type="password" id="matkhau2" name="psw2" placeholder="Vui lòng nhập mật khẩu">
+							</td>
+						</tr>
+						<tr>
+							<td><strong style="font-size:20px">Cấp Độ Thành Viên</strong></td>
+							<td><strong style="font-size:20px">
+								<input type="radio" name="CDTV" value="Bạc">Bạc
+								<input type="radio" name="CDTV" value="Vàng"> Vàng
+								<input type="radio" name="CDTV" value="Bạch Kim"> Bạch Kim
+								</strong>
+							</td>
+						</tr>
+						<tr>
+							<td><strong style="font-size:20px">Ảnh Đại Diện</strong></td>
+							<td>
+								<input type="file" accept=".png,.jpeg"/>
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2">
+								<strong style="font-size:20px">Thông qua việc tạo tài khoản, bạn đồng ý với <a href="url.html">Điều khoản & Quyền riêng tư của chúng tôi.</a></strong>
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2">
+								<input type="reset" style="font-size:18px" value="Hủy">
+								<input type="submit" style="font-size:18px" value="Đăng Ký">
+							</td>
+						</tr>
+					</table>
+				</form>
+			</fieldset>
+		</main>
+		<footer>
+			<p>&copy; 2021 Bản quyền thuộc về FreeezeVN.<a href="facebook.com">facebook</a> <a href="twitter.com">twitter</a> <a href="prnterest.com">pinterest</a> <a href="#logo">Về Đầu TRang</a></p>
+		</footer>
+	</body>
+</html>	
